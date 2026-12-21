@@ -1,0 +1,8 @@
+bronze/
+silver/
+gold/
+*.duckdb
+*.parquet
+.env
+__pycache__/
+TASK_NOTES.md
