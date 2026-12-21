@@ -1,0 +1,30 @@
+2026-12-22 01:34:25,856 WARNING ds=2026-11-01 page=4 status=429 cəhd=1 → 2.00 s gözləyirəm (Retry-After=2)
+2026-12-22 01:34:27,859 INFO EXTRACT_SUMMARY {"ds": "2026-11-01", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 2.01, "requests": 5, "ok": 4, "s429": 1, "s503": 0, "other_err": 0, "retries": 1, "total_wait": 2.0, "max_wait": 2.0}
+2026-12-22 01:34:30,877 INFO TRANSFORM_SUMMARY {"ds": "2026-11-01", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:34:34,026 INFO LOAD_SUMMARY {"ds": "2026-11-01", "count_before": 3, "count_after": 6}
+2026-12-22 01:34:37,841 INFO EXTRACT_SUMMARY {"ds": "2026-11-02", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 0.02, "requests": 4, "ok": 4, "s429": 0, "s503": 0, "other_err": 0, "retries": 0, "total_wait": 0.0, "max_wait": 0.0}
+2026-12-22 01:34:40,975 INFO TRANSFORM_SUMMARY {"ds": "2026-11-02", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:34:44,154 INFO LOAD_SUMMARY {"ds": "2026-11-02", "count_before": 6, "count_after": 9}
+2026-12-22 01:34:48,011 INFO EXTRACT_SUMMARY {"ds": "2026-11-03", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 0.01, "requests": 4, "ok": 4, "s429": 0, "s503": 0, "other_err": 0, "retries": 0, "total_wait": 0.0, "max_wait": 0.0}
+2026-12-22 01:34:51,056 INFO TRANSFORM_SUMMARY {"ds": "2026-11-03", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:34:54,142 INFO LOAD_SUMMARY {"ds": "2026-11-03", "count_before": 9, "count_after": 9}
+2026-12-22 01:34:57,930 WARNING ds=2026-11-04 page=3 status=429 cəhd=1 → 2.00 s gözləyirəm (Retry-After=2)
+2026-12-22 01:34:59,938 INFO EXTRACT_SUMMARY {"ds": "2026-11-04", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 2.01, "requests": 5, "ok": 4, "s429": 1, "s503": 0, "other_err": 0, "retries": 1, "total_wait": 2.0, "max_wait": 2.0}
+2026-12-22 01:35:03,472 INFO TRANSFORM_SUMMARY {"ds": "2026-11-04", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:35:07,092 INFO LOAD_SUMMARY {"ds": "2026-11-04", "count_before": 9, "count_after": 12}
+2026-12-22 01:35:11,172 WARNING ds=2026-11-05 page=3 status=503 cəhd=1 → 0.02 s gözləyirəm
+2026-12-22 01:35:11,202 INFO EXTRACT_SUMMARY {"ds": "2026-11-05", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 0.04, "requests": 5, "ok": 4, "s429": 0, "s503": 1, "other_err": 0, "retries": 1, "total_wait": 0.025, "max_wait": 0.025}
+2026-12-22 01:35:14,707 INFO TRANSFORM_SUMMARY {"ds": "2026-11-05", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:35:18,423 INFO LOAD_SUMMARY {"ds": "2026-11-05", "count_before": 12, "count_after": 15}
+2026-12-22 01:35:22,519 WARNING ds=2026-11-06 page=4 status=429 cəhd=1 → 2.00 s gözləyirəm (Retry-After=2)
+2026-12-22 01:35:24,523 INFO EXTRACT_SUMMARY {"ds": "2026-11-06", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 2.02, "requests": 5, "ok": 4, "s429": 1, "s503": 0, "other_err": 0, "retries": 1, "total_wait": 2.0, "max_wait": 2.0}
+2026-12-22 01:35:28,057 INFO TRANSFORM_SUMMARY {"ds": "2026-11-06", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:35:31,632 INFO LOAD_SUMMARY {"ds": "2026-11-06", "count_before": 15, "count_after": 18}
+2026-12-22 01:35:35,769 WARNING ds=2026-11-07 page=4 status=503 cəhd=1 → 0.41 s gözləyirəm
+2026-12-22 01:35:36,179 INFO EXTRACT_SUMMARY {"ds": "2026-11-07", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 0.42, "requests": 5, "ok": 4, "s429": 0, "s503": 1, "other_err": 0, "retries": 1, "total_wait": 0.407, "max_wait": 0.407}
+2026-12-22 01:35:39,731 INFO TRANSFORM_SUMMARY {"ds": "2026-11-07", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:35:43,203 INFO LOAD_SUMMARY {"ds": "2026-11-07", "count_before": 18, "count_after": 21}
+2026-12-22 01:36:00,441 WARNING ds=2026-12-20 page=3 status=503 cəhd=1 → 0.04 s gözləyirəm
+2026-12-22 01:36:00,485 INFO EXTRACT_SUMMARY {"ds": "2026-12-20", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 0.06, "requests": 5, "ok": 4, "s429": 0, "s503": 1, "other_err": 0, "retries": 1, "total_wait": 0.04, "max_wait": 0.04}
+2026-12-22 01:36:03,766 INFO TRANSFORM_SUMMARY {"ds": "2026-12-20", "silver_rows": 72, "gold_rows": 3}
+2026-12-22 01:36:06,735 INFO LOAD_SUMMARY {"ds": "2026-12-20", "count_before": 21, "count_after": 24}
