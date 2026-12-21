@@ -28,3 +28,7 @@
 2026-12-22 01:36:00,485 INFO EXTRACT_SUMMARY {"ds": "2026-12-20", "city": "Şamaxı", "pages": 4, "rows": 72, "seconds": 0.06, "requests": 5, "ok": 4, "s429": 0, "s503": 1, "other_err": 0, "retries": 1, "total_wait": 0.04, "max_wait": 0.04}
 2026-12-22 01:36:03,766 INFO TRANSFORM_SUMMARY {"ds": "2026-12-20", "silver_rows": 72, "gold_rows": 3}
 2026-12-22 01:36:06,735 INFO LOAD_SUMMARY {"ds": "2026-12-20", "count_before": 21, "count_after": 24}
+2026-12-22 01:41:39,724 INFO LOAD_SUMMARY {"ds": "2026-11-03", "count_before": 24, "count_after": 24}
+2026-12-22 01:41:40,678 INFO LOAD_SUMMARY {"ds": "2026-11-03", "count_before": 24, "count_after": 24}
+2026-12-22 01:42:05,064 INFO LOAD_SUMMARY {"ds": "2026-11-03", "count_before": 24, "count_after": 24}
+2026-12-22 01:42:06,086 INFO LOAD_SUMMARY {"ds": "2026-11-03", "count_before": 24, "count_after": 24}
